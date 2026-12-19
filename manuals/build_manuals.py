@@ -37,6 +37,7 @@ for lang in ('en','zh'):
  story=[]
  for kind,data in blocks(text):
   if kind in ('title','h2','h3'):
+   if kind=='h3' and data=='Four shots with the phone clamp':story.append(PageBreak())
    if kind=='h2' and data.startswith(('6.','7.','8.','9.','10.')):story.append(PageBreak())
    if kind=='h3' and data.startswith(('Example 1.','Example 2.','Example 3.','範例 1：','範例 2：','範例 3：','Without a Rotator:','沒有 Rotator：')):story.append(PageBreak())
    if kind=='title':story.append(Image(str(ROOT.parent/'assets/icon.png'),width=52,height=52,hAlign='LEFT'));story.append(Spacer(1,10))

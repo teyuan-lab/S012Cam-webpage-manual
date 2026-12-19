@@ -43,7 +43,7 @@ def assembly_video(lang,path):
 def capture_visual(lang,path,mode):
  zh=lang=='zh';title=('Gyro：轉動後持穩，自動拍攝' if mode=='gyro' else 'Timer：在間隔結束前轉好角度') if zh else ('Gyro: turn, hold still, capture automatically' if mode=='gyro' else 'Timer: reach each angle before the interval ends')
  labels=([('0°','按快門拍第 1 張'),('45°','轉到 45°，持穩後自動拍第 2 張'),('90°','轉到 90°，持穩後自動拍第 3 張'),('135°','轉到 135°，持穩後自動拍第 4 張')] if mode=='gyro' else [('0°','按快門拍第 1 張'),('45°','間隔結束前轉到 45°，拍第 2 張'),('90°','間隔結束前轉到 90°，拍第 3 張'),('135°','間隔結束前轉到 135°，拍第 4 張')]) if zh else ([('0°','Press the shutter for photo 1'),('45°','Turn to 45°, then hold still for automatic photo 2'),('90°','Turn to 90°, then hold still for automatic photo 3'),('135°','Turn to 135°, then hold still for automatic photo 4')] if mode=='gyro' else [('0°','Press the shutter for photo 1'),('45°','Reach 45° before the interval ends for photo 2'),('90°','Reach 90° before the interval ends for photo 3'),('135°','Reach 135° before the interval ends for photo 4')])
- return '<section class="capture-demo" aria-label="'+title+'"><h2>'+title+'</h2><p>'+('流程示意，可播放或逐步查看。這是操作教學，不是 App 即時畫面；Gyro 不使用固定秒數。' if zh else 'A guided sequence. Play it or select a step. This illustrates the workflow, not a live app screen; Gyro has no fixed capture interval.')+'</p><div class="sequence-art"><img src="'+asset(path,'s012cam-rotator-positions.png')+'" alt="'+('轉盤四個位置與凸紋指針' if zh else 'Four dial positions and the ridge pointer')+'"><div class="sequence-focus" aria-hidden="true"></div></div><div class="sequence-buttons">'+''.join('<button type="button" data-step="'+str(i)+'" aria-pressed="'+('true' if i==0 else 'false')+'">'+a+'</button>' for i,(a,b) in enumerate(labels))+'</div><div class="sequence-labels" aria-live="polite">'+''.join('<p'+(' hidden' if i else '')+'>'+b+'</p>' for i,(a,b) in enumerate(labels))+'</div><button type="button" class="sequence-play" data-play-label="'+('播放流程' if zh else 'Play sequence')+'" data-pause-label="'+('暫停' if zh else 'Pause')+'">'+('播放流程' if zh else 'Play sequence')+'</button></section><script src="'+rel(path,'guide-media.js')+'" defer></script>'
+ return '<section class="capture-demo" aria-label="'+title+'"><h2>'+title+'</h2><p>'+('流程示意，可播放或逐步查看。這是操作教學，不是 App 即時畫面；Gyro 不使用固定秒數。' if zh else 'A guided sequence. Play it or select a step. This illustrates the workflow, not a live app screen; Gyro has no fixed capture interval.')+'</p><div class="sequence-art"><img src="'+asset(path,'s012cam-rotator-positions.png')+'" alt="'+('轉盤四個位置與頂端凸紋' if zh else 'Four dial positions and rib counts')+'"><div class="sequence-focus" aria-hidden="true"></div></div><div class="sequence-buttons">'+''.join('<button type="button" data-step="'+str(i)+'" aria-pressed="'+('true' if i==0 else 'false')+'">'+a+'</button>' for i,(a,b) in enumerate(labels))+'</div><div class="sequence-labels" aria-live="polite">'+''.join('<p'+(' hidden' if i else '')+'>'+b+'</p>' for i,(a,b) in enumerate(labels))+'</div><button type="button" class="sequence-play" data-play-label="'+('播放流程' if zh else 'Play sequence')+'" data-pause-label="'+('暫停' if zh else 'Pause')+'">'+('播放流程' if zh else 'Play sequence')+'</button></section><script src="'+rel(path,'guide-media.js')+'" defer></script>'
 
 def chapter_path(lang,key):return f'manuals/{lang}/{key}.html'
 def write(path,text):
@@ -99,6 +99,10 @@ def chapter_sources(text,lang):
  get=lambda k:sub[keys[k]]
  result={'start':sec[1]+'\n'+sec[2]+'\n'+sec[8].split('###',1)[0], 'assembly':'\n'.join(sec[n] for n in range(3,7)), 'camera':sec[7], 'results':sec[9], 'files':sec[10]+'\n'+sec[11], 'troubleshooting':sec[12]}
  for key in ['handheld','fixed','gyro','timer','alignment','hand-polarizer']:result[key]=get(key)
+ operation='手機夾版的四角度操作' if lang=='zh' else 'Four shots with the phone clamp'
+ result['operation']='### '+operation+'\n\n'+sub[operation]
+ result['fixed']+='\n\n'+result['operation']
+ result['timer']+='\n\n'+result['operation']
  result['gyro']+='\n\n### '+keys['checks']+'\n\n'+get('checks')
  return result
 
@@ -128,7 +132,7 @@ for lang in ('en','zh'):
    if key=='home':body=content
    else:body=heading(title,desc)+content
    if key=='rotator':
-    body=heading(title,desc)+content+assembly_video(lang,path)+md_html(sources['assembly'],path)+md_html(sources['handheld'],path)
+    body=heading(title,desc)+content+assembly_video(lang,path)+md_html(sources['assembly'],path)+md_html(sources['handheld'],path)+md_html(sources['operation'],path)
     body+='<div class="actions"><a class="button" href="'+rel(path,local(lang,'buy'))+'">'+('比較 DIY 與完整版' if lang=='zh' else 'Compare DIY and assembled')+'</a><a class="button secondary" href="'+rel(path,chapter_path(lang,'assembly'))+'">'+('閱讀完整組裝與校正章節' if lang=='zh' else 'Full assembly and calibration guide')+'</a><a class="button secondary" href="'+rel(path,local(lang,'manual'))+'">'+('開始拍攝' if lang=='zh' else 'Start capturing')+'</a></div>'
    if key=='support':
     tip=('若 Gyro 停在「Turn to XX」，尚未進入「Hold still」，先轉到提示角度，稍微輕觸或輕敲手機一下，再持穩等待，保持構圖不變。' if lang=='zh' else 'If Gyro stays at “Turn to XX” instead of “Hold still”, turn to the requested angle, lightly touch or gently tap the phone once, then hold still without changing the framing.')

@@ -13,6 +13,7 @@ from reportlab.lib.enums import TA_LEFT
 ROOT=Path(__file__).resolve().parent
 # Use an installed font; the final PDF embeds the glyphs it uses.
 FONT=Path('/System/Library/Fonts/Supplemental/Arial Unicode.ttf')
+if not FONT.exists():FONT=Path('C:/Windows/Fonts/msjh.ttc')
 pdfmetrics.registerFont(TTFont('Manual',str(FONT)))
 pdfmetrics.registerFontFamily('Manual',normal='Manual',bold='Manual',italic='Manual',boldItalic='Manual')
 INK=HexColor('#182234');BLUE=HexColor('#165faf');MUTED=HexColor('#52647b');LINE=HexColor('#d9e1eb')
@@ -27,10 +28,10 @@ from markdown_render import inline, blocks
 
 def footer(c,doc):
  c.setStrokeColor(LINE);c.line(48,43,547,43)
- c.setFont('Manual',8);c.setFillColor(MUTED);c.drawString(48,29,'S012Cam 2.0 · 2026-11-22');c.drawRightString(547,29,str(doc.page))
+ c.setFont('Manual',8);c.setFillColor(MUTED);c.drawString(48,29,'S012Cam 2.0 · 2026-12-19');c.drawRightString(547,29,str(doc.page))
 
 for lang in ('en','zh'):
- source=ROOT/f'S012Cam-user-manual-{lang}.md';text=source.read_text()
+ source=ROOT/f'S012Cam-user-manual-{lang}.md';text=source.read_text(encoding='utf8')
  for style in styles.values():style.wordWrap='CJK' if lang=='zh' else None
  pdf=ROOT.parent/'assets'/f's012cam-user-manual-{lang}.pdf'
  story=[]
@@ -41,7 +42,7 @@ for lang in ('en','zh'):
    if kind=='title':story.append(Image(str(ROOT.parent/'assets/icon.png'),width=52,height=52,hAlign='LEFT'));story.append(Spacer(1,10))
    story.append(Paragraph(inline(data),styles[kind]))
   elif kind=='image':
-   alt,path=data;image=Image(str(ROOT/path));ratio=image.imageHeight/image.imageWidth;image.drawWidth=min(499,480/ratio);image.drawHeight=image.drawWidth*ratio;image.keepWithNext=True;story.append(image);story.append(Spacer(1,7))
+   alt,path=data;image=Image(str(ROOT/path));ratio=image.imageHeight/image.imageWidth;limit=305 if Path(path).stem in ('s012cam-polarizer-pads','s012cam-polarizer-fit') else 240 if Path(path).stem in ('clip-base','clip-front','clip-bearing','clip-hub','clip-cubes','clip-dial','clip-clamp','clip-phone','clip-mounted') else 480;image.drawWidth=min(499,limit/ratio);image.drawHeight=image.drawWidth*ratio;image.keepWithNext=True;story.append(image);story.append(Spacer(1,7))
   elif kind=='table':
    n=len(data[0]);first=data[0][0]
    if first in ('No.','編號'):widths=[38,112,349]

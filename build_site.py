@@ -25,11 +25,20 @@ DESCS={'en':{'home':'Explore light with S012Cam. Learn the app, use the Rotator,
 
 def assembly_video(lang,path):
  zh=lang=='zh'
- title='Polarizer Rotator 3D 組裝動畫' if zh else 'Polarizer Rotator 3D assembly animation'
- note='播放 3D 動畫查看零件位置與組裝順序，可隨時暫停或拖動進度條。各步驟的操作細節與校正方式見下方圖文說明。' if zh else 'Watch the 3D animation to see the parts and assembly order. Pause or seek at any time. The illustrated instructions below explain each step and calibration.'
- movie='s012cam-rotator-assembly-3d-'+lang+'.mp4'
- poster='s012cam-rotator-assembly-3d-poster-'+lang+'.jpg'
- return '<section class="animation-panel" aria-label="'+title+'"><h2>'+title+'</h2><p>'+note+'</p><video id="assembly-movie" controls playsinline preload="metadata" poster="'+asset(path,poster)+'"><source src="'+asset(path,movie)+'" type="video/mp4">'+('你的瀏覽器無法播放此影片。' if zh else 'Your browser does not support this video.')+'</video></section>'
+ title='手機夾版組裝影片' if zh else 'Assemble the phone clamp version'
+ note='59 秒無聲動畫。選擇下方步驟即可從該處播放。' if zh else 'This silent animation takes 59 seconds. Choose a step below to jump to it.'
+ media=asset(path,'clip-'+lang)
+ steps=[(3,'定位磁鐵','Magnets'),(11,'軸承','Bearing'),(20,'方磁鐵','Cube magnets'),(29,'偏光片與校正','Polarizer and calibration'),(39,'手機夾與旋鈕','Clamp and knob'),(49,'裝上手機','Fit the phone')]
+ buttons=''.join(f'<button type="button" data-video="assembly-movie" data-time="{t}">0:{t:02d} · {cn if zh else en}</button>' for t,cn,en in steps)
+ return f"""<section class="animation-panel" aria-label="{title}">
+ <h2>{title}</h2><p>{note}</p>
+ <video id="assembly-movie" controls playsinline preload="metadata" poster="{media}.jpg" aria-label="{title}"><source src="{media}.mp4" type="video/mp4"></video>
+ <div class="clip-steps">{buttons}</div>
+ <div class="clip-links"><a href="{media}.html">{'旋轉查看 3D 模型' if zh else 'Explore the 3D model'}</a>
+ <a href="{media}.png">{'放大爆炸圖' if zh else 'View exploded drawing'}</a>
+ <a download href="{media}.mp4">{'下載影片' if zh else 'Download video'}</a>
+ <a href="#legacy-mount">{'舊版 MagSafe 安裝' if zh else 'Earlier MagSafe mount'}</a></div>
+ </section><script src="{rel(path,'guide-media.js')}" defer></script>"""
 
 def capture_visual(lang,path,mode):
  zh=lang=='zh';title=('Gyro：轉動後持穩，自動拍攝' if mode=='gyro' else 'Timer：在間隔結束前轉好角度') if zh else ('Gyro: turn, hold still, capture automatically' if mode=='gyro' else 'Timer: reach each angle before the interval ends')
@@ -38,7 +47,7 @@ def capture_visual(lang,path,mode):
 
 def chapter_path(lang,key):return f'manuals/{lang}/{key}.html'
 def write(path,text):
- p=ROOT/path;p.parent.mkdir(parents=True,exist_ok=True);p.write_text(text+'\n')
+ p=ROOT/path;p.parent.mkdir(parents=True,exist_ok=True);p.write_text(text+'\n',encoding='utf8',newline='\n')
 def heading(title,description,eyebrow='S012Cam'):
  return f'<div class="page-head"><p class="eyebrow">{eyebrow}</p><h1>{html.escape(title)}</h1><p class="lead">{html.escape(description)}</p></div>'
 def side(path,lang,key):
@@ -64,7 +73,7 @@ def md_html(text,path):
    data=re.sub(r'^(?:- |\d+\. )','',data);out.append('<li>'+inline(data)+'</li>');continue
   close_list()
   if kind in ('title','h2','h3'):
-   tag={'title':'h1','h2':'h2','h3':'h3'}[kind];out.append(f'<{tag}>{inline(data)}</{tag}>')
+   tag={'title':'h1','h2':'h2','h3':'h3'}[kind];anchor=' id="legacy-mount"' if data.startswith(('舊版 MagSafe｜安裝磁鐵貼片','Earlier MagSafe version — Fit the magnet sticker')) else '';out.append(f'<{tag}{anchor}>{inline(data)}</{tag}>')
   elif kind=='image':
    alt,name=data;src=asset(path,Path(name).name);w,h=PILImage.open(ROOT/'assets'/Path(name).name).size;out.append(f'<figure><a href="{src}"><img src="{src}" alt="{html.escape(alt,quote=True)}" width="{w}" height="{h}" loading="lazy"></a></figure>')
   elif kind=='caption':
@@ -97,7 +106,7 @@ def manual_hub(lang,path):
  zh=lang=='zh';a=lambda key:rel(path,chapter_path(lang,key))
  body=heading(TITLES[lang]['manual'],DESCS[lang]['manual'],'S012Cam 2.0')
  body+='<figure class="manual-cover"><a href="'+a('camera')+'"><img src="'+asset(path,'s012cam-camera-numbered-20261122.png')+'" alt="'+('實際相機畫面與十二個控制位置' if zh else 'Actual camera screen with twelve numbered controls')+'"></a><figcaption>'+('從實際畫面認識按鈕，再跟著組裝圖與動畫開始量測。' if zh else 'Learn the controls on the actual screen, then follow the assembly illustrations and animation.')+'</figcaption></figure>'
- body+='<div class="manual-jump"><h2>'+('第一次使用？' if zh else 'First measurement?')+'</h2><p>'+('先安裝並檢查偏光片，再選操作方式與拍攝模式。' if zh else 'Fit and check the polarizer, then choose a setup and a capture mode.')+'</p><a class="button" href="'+a('start')+'">'+('從快速開始閱讀' if zh else 'Start with the quick guide')+'</a></div>'
+ body+='<div class="manual-jump"><h2>'+('第一次使用？' if zh else 'First measurement?')+'</h2><p>'+('先看底座有沒有長孔，選用手機夾版或 MagSafe 版的安裝步驟，再檢查透光軸。' if zh else 'Check whether your base has a slot. Follow the clamp or MagSafe mounting instructions, then check the polarizer axis.')+'</p><a class="button" href="'+a('start')+'">'+('從快速開始閱讀' if zh else 'Start with the quick guide')+'</a> <a class="button secondary" href="'+a('assembly')+'">'+('組裝影片與爆炸圖' if zh else 'Assembly video and exploded view')+'</a></div>'
  for title,cards in [(('選擇操作方式' if zh else 'Choose how to support the iPhone'),['handheld','fixed']),(('選擇拍攝模式' if zh else 'Choose a capture mode'),['gyro','timer'])]:
   body+='<section><h2>'+title+'</h2><div class="grid2">'
   notes={'en':{'handheld':'Use both hands and turn the Rotator gently. Alignment is recommended.','fixed':'Use a tripod or a firm support. If nothing moves, calculate without aligning.','gyro':'Turn the dial, then hold still for automatic photos 2–4.','timer':'Turn the dial before the next fixed interval ends. Default: 2 seconds.'},'zh':{'handheld':'雙手握持，輕轉 Rotator。建議對齊後計算。','fixed':'使用腳架或穩固支撐物。手機與場景未移動時，可不對齊直接計算。','gyro':'轉動轉盤後持穩，自動拍攝第 2 至第 4 張。','timer':'固定間隔結束前轉好角度；預設間隔為 2 秒。'}}
@@ -110,16 +119,16 @@ def manual_hub(lang,path):
  return body
 
 for lang in ('en','zh'):
- other='zh' if lang=='en' else 'en';text=(ROOT/'manuals'/f'S012Cam-user-manual-{lang}.md').read_text();sources=chapter_sources(text,lang)
+ other='zh' if lang=='en' else 'en';text=(ROOT/'manuals'/f'S012Cam-user-manual-{lang}.md').read_text(encoding='utf8');sources=chapter_sources(text,lang)
  for key in ['home','polarization','app','rotator','manual','buy','support','privacy']:
   path=local(lang,key);title=TITLES[lang][key];desc=DESCS[lang][key]
   if key=='manual':body=manual_hub(lang,path)
   else:
-   content=(ROOT/'content'/lang/(key+'.html')).read_text()
+   content=(ROOT/'content'/lang/(key+'.html')).read_text(encoding='utf8')
    if key=='home':body=content
    else:body=heading(title,desc)+content
    if key=='rotator':
-    body=heading(title,desc)+assembly_video(lang,path)+md_html(sources['assembly'],path)+md_html(sources['handheld'],path)
+    body=heading(title,desc)+content+assembly_video(lang,path)+md_html(sources['assembly'],path)+md_html(sources['handheld'],path)
     body+='<div class="actions"><a class="button" href="'+rel(path,local(lang,'buy'))+'">'+('比較 DIY 與完整版' if lang=='zh' else 'Compare DIY and assembled')+'</a><a class="button secondary" href="'+rel(path,chapter_path(lang,'assembly'))+'">'+('閱讀完整組裝與校正章節' if lang=='zh' else 'Full assembly and calibration guide')+'</a><a class="button secondary" href="'+rel(path,local(lang,'manual'))+'">'+('開始拍攝' if lang=='zh' else 'Start capturing')+'</a></div>'
    if key=='support':
     tip=('若 Gyro 停在「Turn to XX」，尚未進入「Hold still」，先轉到提示角度，稍微輕觸或輕敲手機一下，再持穩等待，保持構圖不變。' if lang=='zh' else 'If Gyro stays at “Turn to XX” instead of “Hold still”, turn to the requested angle, lightly touch or gently tap the phone once, then hold still without changing the framing.')

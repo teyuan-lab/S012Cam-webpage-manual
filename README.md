@@ -10,7 +10,7 @@ The site is static HTML/CSS/JavaScript, published by GitHub Pages from main at t
 
 English and Traditional Chinese manual sources are in `manuals/`. Published PDFs are in `assets/`. The camera reference uses the approved original iPhone 16 Pro screenshot with numbered document annotations.
 
-To rebuild the manuals, run `python3 manuals/build_manuals.py` with ReportLab installed. The script uses macOS Arial Unicode and embeds its glyphs. Run `python3 build_site.py` to rebuild the web manuals and chapter pages. Update the font path when building on another operating system.
+To rebuild the manuals, run `python3 manuals/build_manuals.py` with ReportLab installed. The script uses macOS Arial Unicode or Windows Microsoft JhengHei and embeds its glyphs. Run `python3 build_site.py` to rebuild the web manuals and chapter pages. Update the font path when building on another operating system.
 
 Contact: teyuan@gmail.com
 
@@ -28,9 +28,9 @@ The old complete manual HTML and PDF URLs are preserved. Former home-page sectio
 
 ### Instruction media
 
-The illustrated manuals retain 16 reusable diagrams and comparison photographs from the supplied earlier manuals, alongside the current 2.0 camera and results screenshots. The MagSafe drawing shows the current five-pad plate; old direct-to-phone pad instructions are not used.
+The phone clamp is the primary mounting example. Both mounts share the dial and calibration steps. Section 6 retains the earlier MagSafe plate instructions. Edit the Markdown sources for both languages, including removal and troubleshooting.
 
-The Rotator pages, assembly chapters and complete web manuals use `assets/s012cam-rotator-assembly-3d-en.mp4` and `assets/s012cam-rotator-assembly-3d-zh.mp4`, matched to the page language. Their posters are frames from the corresponding videos. Native video controls support pause and seeking; the written instructions provide operation and calibration details. The four-position Gyro/Timer walkthrough uses `guide-media.js`. Nothing autoplays.
+Rotator, Assembly and the complete web manual load the localized assets/clip-en and assets/clip-zh files. Each set has a 59-second silent MP4, JPG poster, PNG exploded view and standalone WebGL 2 viewer. The viewer runs offline after download. Keep the timestamps in assembly_video() aligned with the videos. The clamp hardware and trial knob fit are illustrative. No STEP files or ordering terms are changed.
 
 The static page generator requires Pillow to read image dimensions. PDF generation also requires ReportLab and the configured CJK font.
 

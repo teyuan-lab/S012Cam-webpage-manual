@@ -1,6 +1,6 @@
 # S012Cam User Manual
 
-App version 2.0 · 22 November 2026
+App version 2.0 · Manual updated 19 December 2026
 
 ## 1. Welcome and compatibility
 
@@ -12,13 +12,13 @@ Every model shows a 1× camera button. Models with an ultra wide camera also sho
 
 You can use the S012Cam Polarizer Rotator accessory (Fig. 1) or hold a hand-held linear polarizer in front of the lens and turn it through four angles. With a hand-held polarizer, mount or secure the iPhone and use Timer. Estimated angles, tilt and position changes affect the result. Do not use the values from this method as a quantitative reference. See section 8.
 
-![Rotator mounted on the iPhone. The base stays fixed; the dial carries the polarizer.](../assets/s012cam-rotator-mounted.png)
+![The clamp holds the base against the iPhone. Turn only the dial during capture. Leave the knob tight.](../assets/clip-mounted.png)
 
-Fig. 1. Rotator mounted on the iPhone. The base stays fixed; the dial carries the polarizer.
+Fig. 1. The clamp holds the base against the iPhone. Turn only the dial during capture. Leave the knob tight.
 
 ## 2. Before you start
 
-Keep the 15 small, strong magnets and the MagSafe magnet sticker away from children, pets, pacemakers and other medical implants. Swallowed magnets are dangerous.
+Keep the 15 small, strong magnets and, on the earlier model, the MagSafe sticker away from children, pets, pacemakers and other medical implants. Swallowed magnets are dangerous.
 
 Keep the round magnets in one stack. Insert them without flipping them. Cut printing supports away from your hands. Press the bearing only on its outer ring. Keep dust and sand out of it.
 
@@ -28,17 +28,24 @@ You will need small pliers, a utility knife, a soft cloth, a fine marker, and a 
 
 ## 3. Check the parts
 
+**Identify the base.** A long slot identifies the clamp version listed below. If you have a separate plate with a ring groove, see the MagSafe note below the table. Both versions use the same dial assembly and polarizer calibration steps.
+
 | Part | Quantity | Purpose |
 | --- | --- | --- |
-| Base | 1 | Holds the bearing and carries the MagSafe plate. |
-| Dial | 1 | Holds the polarizer and turns on the bearing. |
-| MagSafe plate | 1 | Holds the magnet sticker and joins the base to the iPhone. |
-| MagSafe magnet sticker | 1 | A ring of magnets with a tail. Outer diameter 54 mm; inner diameter 46 mm. Both sticky sides are covered by blue film. |
+| One-piece base | 1 | The channel keeps the clamp from twisting. The slot lets you centre the lens. |
+| Dial (Lid) | 1 | Holds the polarizer and turns on the bearing. |
+| Phone clamp | 1 | Rear socket for the base, end socket for a tripod. |
+| Six-lobe knob | 1 | The hex socket captures the bolt head for hand tightening. |
+| Hex bolt | 1 | 1/4″-20 UNC × 1/2″, 12.7 mm under the head. No washer. |
 | Thin ball bearing | 1 | 50 × 65 × 7 mm. Lets the dial turn smoothly. |
 | Round magnets | 12 | Eight in the base and four in the dial. They make the dial click into place. |
 | Cube magnets | 3 | 4 × 4 × 4 mm. Hold the bearing's inner ring against the base. |
 | Linear polarizer | 1 | 60 × 60 mm. Filters light along one axis. |
-| Nano gel pads | 9 | 10 × 10 mm. Four hold the polarizer; five join the MagSafe plate to the base. |
+| Gel pads | 4 | One 10 × 10 mm pad at each corner of the polarizer. |
+
+**Earlier MagSafe version.** Use the original base, a separate plate and a magnetic ring with a tail (54 mm outside, 46 mm inside). Omit the clamp, knob and bolt. Add five pads for the plate, nine in total.
+
+![Exploded view of the clamp version](../assets/clip-en.png)
 
 The base stays fixed on the iPhone. The dial turns. The base pointer reads the groups of one, two, three or four ridges on the dial. The direction arrows show which way to turn. The double-headed arrows mark the 0° polarizer axis.
 
@@ -61,7 +68,7 @@ Fig. 3. Positions 1–4 correspond to 0°, 45°, 90° and 135°. Read the ridge 
 
 ## 4. Assemble the rotator
 
-Watch the calibration, bearing and MagSafe installation animation online: https://teyuan-lab.github.io/S012Cam-webpage-manual/rotator.html#assembly-movie
+Watch the 59-second clamp assembly video https://teyuan-lab.github.io/S012Cam-webpage-manual/rotator.html#assembly-movie
 
 ### Step 1. Check the printed parts
 
@@ -69,45 +76,45 @@ If your print used supports, remove the large pieces with small pliers and caref
 
 ### Step 2. Insert the round magnets
 
-Keep all 12 magnets stacked. Slide each magnet off the same end. Always insert the same face first. Press eight into the base and four into the dial until flush. If one is reversed, push it out through the small hole behind its pocket with a blunt pin and flip it (Fig. 4, Fig. 5).
+Set the base and dial face up with the double-headed arrows visible. Slide each magnet off the same end of the stack without flipping it. Press eight flush with the base. Seat four in the Ø4.2 mm pockets on the front of the dial. The Ø2 mm holes on the back are for removal only. If a stop repels, push the reversed magnet out with a blunt pin and turn it over.
 
-![Keep the same face up on every round magnet. Slide each magnet from the same end of the stack.](../assets/s012cam-magnet-insertion.png)
+![All eight base magnets have the same pole up. Red and blue flashes illustrate polarity.](../assets/clip-base.png)
 
-Fig. 4. Keep the same face up on every round magnet. Slide each magnet from the same end of the stack.
+Fig. 4. All eight base magnets have the same pole up. Red and blue flashes illustrate polarity.
 
-![Eight round magnets go in the base; four go in the dial.](../assets/s012cam-magnet-pockets.png)
+![Keep the same pole up on the four dial magnets as on the base. The facing surfaces will attract.](../assets/clip-front.png)
 
-Fig. 5. Eight round magnets go in the base; four go in the dial.
+Fig. 5. Keep the same pole up on the four dial magnets as on the base. The facing surfaces will attract.
 
 ### Step 3. Fit the bearing
 
 Turn the dial upside down. Put the bearing in its round recess. Press evenly around the outer ring until it reaches the lip (Fig. 6).
 
-![Press evenly on the bearing outer ring only.](../assets/s012cam-bearing-fit.png)
+![Press evenly on the bearing outer ring only.](../assets/clip-bearing.png)
 
 Fig. 6. Press evenly on the bearing outer ring only.
 
 ### Step 4. Join the dial and base
 
-Lower the dial and bearing onto the base. The bearing's inner ring slides over the raised hub (Fig. 7).
+Turn the dial face up with the bearing seated. Lower the inner ring straight over the hub on the base (Fig. 7).
 
-![Lower the dial and bearing together onto the base hub.](../assets/s012cam-dial-on-base.png)
+![Lower the dial and bearing together onto the base hub.](../assets/clip-hub.png)
 
 Fig. 7. Lower the dial and bearing together onto the base hub.
 
 ### Step 5. Insert the cube magnets
 
-Through the centre of the dial, put the three cube magnets in their seats. They hold the bearing's inner ring against the base (Fig. 8).
+Slide three cube magnets outwards from the centre into their seats to secure the bearing’s inner ring (Fig. 8).
 
-![The three blue circles show the cube magnet seats.](../assets/s012cam-cube-magnets.png)
+![The three cubes stay with the base as the dial turns.](../assets/clip-cubes.png)
 
-Fig. 8. The three blue circles show the cube magnet seats.
+Fig. 8. The three cubes stay with the base as the dial turns.
 
 ### Step 6. Test the dial
 
-Turn the dial once in the direction of the arrows. It should click and hold every 45°, with no scraping. The gap between dial and base is about 1 mm. The cube magnets stay with the base and inner ring; they do not turn with the dial. If a stop repels the dial, reverse the round magnet at that stop (Fig. 9).
+From the lens side, turn the dial clockwise one full revolution. Feel for eight stops, 45° apart. The base, cubes and inner ring should stay still. The dial should turn without scraping (Fig. 9).
 
-![Check the assembled rotator before fitting the polarizer. The dial must turn without scraping.](../assets/s012cam-rotator-assembled.png)
+![Check the assembled rotator before fitting the polarizer. The dial must turn without scraping.](../assets/clip-dial.png)
 
 Fig. 9. Check the assembled rotator before fitting the polarizer. The dial must turn without scraping.
 
@@ -147,15 +154,33 @@ Fig. 13. Four gel pads hold the polarizer in the dial pockets.
 
 Fig. 14. Align the transmission-axis mark with the double-headed arrows at position 1.
 
-## 6. Fit the MagSafe plate and mount the rotator
+## 6. Mount the rotator on the iPhone
 
-### Fit the magnet sticker
+### Phone clamp — check the knob first
+
+Pass the bolt through the knob from the hex socket side. The head must seat fully. The 1/4″-20 designation specifies the thread. Measure the head across the flats separately. The animation shows a trial 10.95 mm socket with an illustrative 10.90 mm head. If it binds, use a matching knob. Never force it.
+
+![Rear socket aligned with the slot and end socket facing down.](../assets/clip-clamp.png)
+
+### Phone clamp — fit the phone and centre the lens
+
+1. Seat the clamp against both sides of the channel. Align the brass rear socket with the slot. Point the end socket down, away from the dial, for tripod access.
+2. Pass the bolt through the slot. Turn the knob clockwise into the rear socket, leaving room to slide the base. Omit the washer. If the bolt bottoms out while the base is loose, stop and check socket depth.
+3. Hold the phone securely. Open the moving jaw, insert the phone and slowly release the jaw clear of the volume buttons.
+4. Open S012Cam. Slide the base along the slot to centre the lens. Check all four corners with each lens you plan to use, then hand-tighten the knob. If the ultra wide view has dark corners, remove the case and realign.
+5. Turn to 0°, 45°, 90° and 135°. The base should stay still and the dial should clear the clamp. For tripod use, attach the tripod head to the end socket.
+
+![Open the moving jaw and place the iPhone between the jaws.](../assets/clip-phone.png)
+
+With the clamp fitted, skip to the polarization check at the end of this section.
+
+### Earlier MagSafe version — Fit the magnet sticker
 
 1. With both blue films still on, try both sides of the magnet sticker against the iPhone. Find the side that holds firmly.
 2. Peel the blue film from that side. Press that side into the ring groove on top of the MagSafe plate. Put the tail in the slot. The two small ears belong to the film and come away with it.
 3. Press firmly around the whole ring. Leave the second film on until joining the plate to the base.
 
-### Join the plate to the base
+### Earlier MagSafe version — Join the plate to the base
 
 1. Put the five remaining gel pads in the five square pockets: one at the centre and one at each corner.
 2. Peel the pad liners and the sticker's second blue film.
@@ -166,13 +191,17 @@ Fig. 14. Align the transmission-axis mark with the double-headed arrows at posit
 
 Fig. 15. MagSafe plate: the ring and tail hold the magnet sticker. Five gel pads join the plate to the base.
 
-### Mount and check
+### Earlier MagSafe version — Mount and check
 
 Wipe the back of the iPhone with a soft cloth. Snap on the rotator with the camera window over the lenses. Open S012Cam and check every available camera. If an edge is blocked, lift the rotator off and mount it again.
 
 For the full ultra wide view, remove the iPhone case. A case can block the upper-left corner of this view.
 
-Before the first measurement, hold the iPhone level and measure glare on a flat horizontal surface. The result should show horizontal polarization. If it shows vertical, refit the polarizer after turning it 90°.
+
+
+### Polarization check for both mounts
+
+Hold the iPhone level and measure glare from a glossy horizontal surface. Expect horizontal polarization. If it appears vertical, check position 1 and the capture order. Recheck the transmission axis in section 5 and rotate the polarizer 90° before refitting if needed.
 
 ## 7. Camera screen
 
@@ -404,7 +433,9 @@ If an older measurement is listed as **Pictures only**, it can show its saved im
 
 ## 11. Remove the rotator and care for it
 
-Hold the iPhone firmly. With the other hand, hold the base near one end of its mounting plate. Tilt it away from that end, like another MagSafe accessory. Do not pull or twist the dial.
+**Phone clamp.** Support the phone and remove the assembly from the tripod. Open the jaw, lift out the phone and release the jaw. To separate the base and clamp, turn the knob anticlockwise and keep the bolt with it.
+
+**Earlier MagSafe version.** Hold the iPhone firmly. With the other hand, hold the base near one end of its mounting plate. Tilt it away from that end, like another MagSafe accessory. Do not pull or twist the dial.
 
 The gel pads stay on the rotator. You do not need to remove them to take the rotator off. If you remove the polarizer or MagSafe plate and the pads become dusty, rinse the pads with clean water. Do not use soap, alcohol or tissue. Let them air-dry completely before fitting them again.
 
@@ -425,9 +456,10 @@ Clean the polarizer with a soft dry cloth. Do not use alcohol or solvents. Keep 
 | Coloured fringes or alignment failure | Hold steadier, use a tripod, step back or choose a flatter scene. Try Align and Calculate. |
 | Angles consistently wrong | Check the 0° axis and the order 0°, 45°, 90°, 135°. Repeat the polarizer check in section 6. |
 | A dial stop repels | Push the round magnet out through its rear hole and flip it. |
-| Dial does not click or scrapes | Check all 12 round magnets are flush. Re-seat the bearing and remove support material or dirt. |
+| Dial does not click or scrapes | Check all 12 round magnets are seated. Re-seat the bearing and remove support material or dirt. |
 | Dark corners | Re-centre the camera window. Remove the case for the full ultra wide view. |
-| Rotator slips | Check the magnet sticker orientation in section 6. |
+| Base turns with the dial | Seat the clamp in the channel and the head in the knob. Check that the bolt has not bottomed out. |
+| MagSafe mount slips | Check the sticker orientation in section 6. |
 | Plate or polarizer comes loose | Rinse dusty gel pads with water and air-dry them completely. |
 
 Support: https://teyuan-lab.github.io/S012Cam-webpage-manual/

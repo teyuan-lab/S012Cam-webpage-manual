@@ -47,9 +47,9 @@ You will need small pliers, a utility knife, a soft cloth, a fine marker, and a 
 
 ![Exploded view of the clamp version](../assets/clip-en.png)
 
-The base stays fixed on the iPhone. The dial turns. The base pointer reads the groups of one, two, three or four ridges on the dial. The direction arrows show which way to turn. The double-headed arrows mark the 0° polarizer axis.
+Look at the lens side with the clamp on the left and dial on the right. Count the short ribs at the top of the dial to read the angle. During capture, turn only the dial. Keep the base and six-lobe knob still.
 
-| Position | Ridges at the pointer | Angle |
+| Position | Ribs at the top | Angle |
 | --- | --- | --- |
 | 1 | 1 | 0° |
 | 2 | 2 | 45° |
@@ -58,13 +58,13 @@ The base stays fixed on the iPhone. The dial turns. The base pointer reads the g
 
 Each ridge count appears twice, on opposite sides. Both give the same polarizer angle. The dial clicks every 45°, eight times in one turn (Fig. 2, Fig. 3).
 
-![Dial guide: four pad pockets, direction arrows, axis arrows and groups of one to four ridges.](../assets/s012cam-dial-guide.png)
+![Front of the short-rib dial with magnet openings, pad locations and polarizer outline.](../assets/s012cam-dial-guide.png)
 
-Fig. 2. Dial guide: four pad pockets, direction arrows, axis arrows and groups of one to four ridges.
+Fig. 2. Numbers count the ribs in each group. The Ø4.2 mm openings take the magnets. Diamonds show the pad positions and the dashed square outlines the polarizer. Gold arrows mark the 0° axis. Turn clockwise one stop along the green arrow.
 
-![Positions 1–4 correspond to 0°, 45°, 90° and 135°. Read the ridge group at the base pointer.](../assets/s012cam-rotator-positions.png)
+![Four detail views show one, two, three and four ribs at the top of the dial.](../assets/s012cam-rotator-positions.png)
 
-Fig. 3. Positions 1–4 correspond to 0°, 45°, 90° and 135°. Read the ridge group at the base pointer.
+Fig. 3. Four positions on the clamp version. Turn clockwise one stop at a time. The amber triangle points to one, two, three and four ribs at 0°, 45°, 90° and 135°. Blue arrows show the transmission axis.
 
 ## 4. Assemble the rotator
 
@@ -76,7 +76,7 @@ If your print used supports, remove the large pieces with small pliers and caref
 
 ### Step 2. Insert the round magnets
 
-Set the base and dial face up with the double-headed arrows visible. Slide each magnet off the same end of the stack without flipping it. Press eight flush with the base. Seat four in the Ø4.2 mm pockets on the front of the dial. The Ø2 mm holes on the back are for removal only. If a stop repels, push the reversed magnet out with a blunt pin and turn it over.
+Face the large magnet openings upwards on both the base and dial. Slide each magnet off the same end of the stack without flipping it. Press eight flush with the base. Seat four in the Ø4.2 mm pockets on the front of the dial. The Ø2 mm holes on the back are for removal only. If a stop repels, push the reversed magnet out with a blunt pin and turn it over.
 
 ![All eight base magnets have the same pole up. Red and blue flashes illustrate polarity.](../assets/clip-base.png)
 
@@ -141,18 +141,18 @@ Fig. 12. Mark the vertical transmission axis on the protective film while the gl
 
 ### Fit it to the dial
 
-1. Set the dial to position 1, with one ridge at the pointer.
-2. Put four gel pads in the four dial pockets. Peel the top liners.
-3. Keep the polarizer's protective film facing up. Line up its pen mark with the double-headed arrows. Match its edges to the engraved outline.
+1. Place the slotted end of the base on the left. Turn the dial to position 1 with a single rib at the top.
+2. Place one 10 × 10 mm gel pad at each diagonal position in Fig. 13. Turn the pads like diamonds, keep them clear of the opening and peel the top liners.
+3. Keep the protective liner facing up. Turn the axis mark you drew until it is horizontal, parallel to the gold arrows in Fig. 14. Centre the polarizer over the opening.
 4. Press the four corners onto the pads. Remove the protective film. The corners extending slightly beyond the dial are normal (Fig. 13, Fig. 14).
 
-![Four gel pads hold the polarizer in the dial pockets.](../assets/s012cam-polarizer-pads.png)
+![Four diamond-shaped gel pads on the dial.](../assets/s012cam-polarizer-pads.png)
 
-Fig. 13. Four gel pads hold the polarizer in the dial pockets.
+Fig. 13. The four turquoise diamonds are the gel pads. The dashed square shows where the 60 × 60 mm polarizer will sit.
 
-![Align the transmission-axis mark with the double-headed arrows at position 1.](../assets/s012cam-polarizer-fit.png)
+![At position 1 the blue mark on the liner runs parallel to the gold arrows.](../assets/s012cam-polarizer-fit.png)
 
-Fig. 14. Align the transmission-axis mark with the double-headed arrows at position 1.
+Fig. 14. The blue line represents the axis mark on the liner. At position 1 it runs parallel to the long edge of the landscape phone. The triangle and arrows are visual guides.
 
 ## 6. Mount the rotator on the iPhone
 
@@ -293,18 +293,26 @@ The shutter button always works. Press it during a set to take the current photo
 
 Set Photos 2–4 (11) to Timer. Set Interval (3), 2 seconds by default. Press the shutter for photo 1. Turn the dial to each prompted angle before the next interval ends. Photos 2–4 use the fixed interval. In Gyro mode, Interval is dimmed because it is not used.
 
+### Four shots with the phone clamp
+
+Attach the tripod head to the end socket on the clamp. Check that the base is secure. Start at position 1 and tap the shutter once. Follow the app prompts, turning only the dial one stop at a time. Let it settle before the next exposure. With Timer, allow enough time for each turn and pause.
+
+![Tripod-mounted clamp version. Turn clockwise from the lens side or anticlockwise as seen from the screen.](../assets/clip-operation.png)
+
+Fig. 19. The same turn looks clockwise from the camera side (left) and anticlockwise from the screen side (right). The amber circle marks the shutter. The lower row shows the transmission axis in blue from the camera side at 0°, 45°, 90° and 135°.
+
 ### Without a Rotator: use a hand-held polarizer
 
 ![Hand-held polarizer with a fixed iPhone and four rotation angles](../assets/s012cam-hand-held-polarizer.png)
 
-Fig. 19. Use a tripod or firm support and select Timer for Photos 2–4. The upper view is from the camera side. The lower views are from the screen side, with a phone screen corner in the foreground. Blue lines mark the transmission axis at 0°, 45°, 90° and 135°. Keep the selected lens's entire field of view within the clear filter at every angle.
+Hand-held polarizer. Use a tripod or firm support and select Timer for Photos 2–4. The upper view is from the camera side. The lower views are from the screen side, with a phone screen corner in the foreground. Blue lines mark the transmission axis at 0°, 45°, 90° and 135°. Keep the selected lens's entire field of view within the clear filter at every angle.
 
 1. Mount the iPhone on a tripod or secure it on a firm support. Choose a still scene.
 2. Hold the linear polarizer by its edges in front of the selected camera. The entire field of view must pass through the clear area of the polarizer at all four angles. Use a large enough sheet and hold it close to the lens without touching it. Keep fingers and the filter frame out of the view. Keep the polarizer roughly parallel to the back of the phone. Check the preview at each angle for blocked edges or dark corners.
 3. Set the transmission axis along the long edge of the landscape iPhone for 0°. The edge of the filter is not necessarily its transmission axis.
 4. Set Photos 2–4 (11) to Timer. The default interval is 2 seconds. Use a longer interval if you need more time to turn and settle.
 5. Press the shutter for photo 1. From the screen side, turn counterclockwise to 45°, 90° and 135°, measured from the starting position. Follow the prompt, reach each angle before the next photo, and hold still.
-6. Do not move the iPhone. If the phone and scene stayed fixed, choose Calculate Without Aligning after photo 4 (Fig. 19).
+6. Do not move the iPhone. If the phone and scene stayed fixed, choose Calculate Without Aligning after photo 4.
 
 Hand rotation makes the angle, tilt and position hard to repeat. This method can show polarization patterns, but its values are not a quantitative reference. Securing the phone and using Timer reduce handling disturbance; they do not remove polarizer angle errors. This limitation applies only to a hand-held polarizer with hand-estimated angles. With a correctly fitted and calibrated Polarizer Rotator, captured at its indexed positions, the measurement values can be used as a reference.
 

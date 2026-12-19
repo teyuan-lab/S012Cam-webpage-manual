@@ -28,5 +28,6 @@ def blocks(text):
   para=[s];i+=1
   while i<len(lines) and lines[i].strip() and not re.match(r'^(#|\||!\[|- |\d+\. )',lines[i].strip()):
    para.append(lines[i].strip());i+=1
-  yield 'caption' if re.match(r'^(Fig\. \d+\.|Figure \d+\.|圖 \d+：)',s) else 'body',' '.join(para)
+  caption=s.startswith(('手持偏振片示範。','Hand-held polarizer. ')) or re.match(r'^(Fig\. \d+\.|Figure \d+\.|圖 \d+：)',s)
+  yield 'caption' if caption else 'body',' '.join(para)
 

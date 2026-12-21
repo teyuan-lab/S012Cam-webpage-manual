@@ -1,6 +1,6 @@
 # S012Cam User Manual
 
-App version 2.0 · Manual updated 19 December 2026
+App version 2.0 · Manual updated 21 December 2026
 
 ## 1. Welcome and compatibility
 
@@ -158,7 +158,7 @@ Fig. 14. The blue line represents the axis mark on the liner. At position 1 it r
 
 ### Phone clamp — check the knob first
 
-Pass the bolt through the knob from the hex socket side. The head must seat fully. The 1/4″-20 designation specifies the thread. Measure the head across the flats separately. The animation shows a trial 10.95 mm socket with an illustrative 10.90 mm head. If it binds, use a matching knob. Never force it.
+Insert the bolt from the hex socket side of the knob. Check that the head seats fully. The 1/4″-20 designation specifies the thread. Measure the head across two parallel flats separately. Our sample measures about 9.7 mm across flats. The 10.00 mm trial socket allows 0.15 mm per side before printing tolerances. If the head binds or spins freely, use a matching knob. Never force it.
 
 ![Rear socket aligned with the slot and end socket facing down.](../assets/clip-clamp.png)
 

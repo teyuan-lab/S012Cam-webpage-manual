@@ -28,7 +28,7 @@ from markdown_render import inline, blocks
 
 def footer(c,doc):
  c.setStrokeColor(LINE);c.line(48,43,547,43)
- c.setFont('Manual',8);c.setFillColor(MUTED);c.drawString(48,29,'S012Cam 2.0 · 2026-12-19');c.drawRightString(547,29,str(doc.page))
+ c.setFont('Manual',8);c.setFillColor(MUTED);c.drawString(48,29,'S012Cam 2.0 · 2026-12-21');c.drawRightString(547,29,str(doc.page))
 
 for lang in ('en','zh'):
  source=ROOT/f'S012Cam-user-manual-{lang}.md';text=source.read_text(encoding='utf8')
